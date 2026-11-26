@@ -7,5 +7,4 @@ export * from "./gomoku";
 export * from "./junqi";
 export * from "./junqi-flip";
 export * from "./meal-budget";
-export * from "./todos";
 export * from "./xiangqi";
